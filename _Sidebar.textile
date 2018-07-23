@@ -1,0 +1,11 @@
+# Inicio
+## Conectado
+## Desconectado
+# Registros
+## Ingreso
+## Salida
+# Configuraciones y herramientas
+## Leer tarjeta
+## Registrar nueva tarjeta
+## Eliminar datos de asistencia
+## Ver IP
