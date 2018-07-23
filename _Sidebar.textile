@@ -1,7 +1,6 @@
 # Inicio
 ## "Conectado":https://github.com/Lexuil/AsisRfid/wiki/Modo-conectado
 ### "Conexión a Wifi":https://github.com/Lexuil/AsisRfid/wiki/Conexi%C3%B3n-a-Wifi
-### Descargar o ver datos
 ## Desconectado
 # Registros
 ## Ingreso
@@ -11,3 +10,4 @@
 ## Registrar nueva tarjeta
 ## Eliminar datos de asistencia
 ## Ver IP
+## Descargar o ver datos
