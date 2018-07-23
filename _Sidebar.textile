@@ -1,5 +1,7 @@
 # Inicio
 ## "Conectado":https://github.com/Lexuil/AsisRfid/wiki/Modo-conectado
+### Conexión a Wifi
+### Descargar o ver datos
 ## Desconectado
 # Registros
 ## Ingreso
