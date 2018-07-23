@@ -2,6 +2,7 @@ Para conectarte tienes dos opciones. Hacerlo a una red ya configurada, o configu
 
 ## Red ya configurada
 Al iniciar el modo conectado verás las redes que están ya almacenadas en el dispositivo. Para pasar por todas estas pulsa 1 o 2.
+
 <img src=https://github.com/Lexuil/AsisRfid/blob/master/img/conexion_wifi1.png alt="alt text" height=100>
 
 Para conectarte al wifi seleccionado pulsa 0. Al hacerlo veras una pantalla mientras se conecta, y otra al estar ya conectado.
