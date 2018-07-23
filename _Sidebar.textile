@@ -8,4 +8,4 @@
 ## "Registrar nueva tarjeta":https://github.com/Lexuil/AsisRfid/wiki/Registrar-nueva-tarjeta
 ## "Eliminar datos de asistencia":https://github.com/Lexuil/AsisRfid/wiki/Eliminar-datos-de-asistencia
 ## "Ver IP":https://github.com/Lexuil/AsisRfid/wiki/Ver-IP
-## Descargar o ver datos
+## "Descargar o ver datos":https://github.com/Lexuil/AsisRfid/wiki/Descargar-o-ver-datos
