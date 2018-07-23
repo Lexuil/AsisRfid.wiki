@@ -4,7 +4,7 @@
 ## "Desconectado":https://github.com/Lexuil/AsisRfid/wiki/Modo-desconectado
 # "Registros":https://github.com/Lexuil/AsisRfid/wiki/Registros
 # "Configuraciones y herramientas":https://github.com/Lexuil/AsisRfid/wiki/Configuraciones-y-herramientas
-## Leer tarjeta
+## "Leer tarjeta":https://github.com/Lexuil/AsisRfid/wiki/Leer-tarjeta
 ## Registrar nueva tarjeta
 ## Eliminar datos de asistencia
 ## Ver IP
