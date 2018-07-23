@@ -2,7 +2,7 @@
 ## "Conectado":https://github.com/Lexuil/AsisRfid/wiki/Modo-conectado
 ### "Conexión a Wifi":https://github.com/Lexuil/AsisRfid/wiki/Conexi%C3%B3n-a-Wifi
 ## "Desconectado":https://github.com/Lexuil/AsisRfid/wiki/Modo-desconectado
-# Registros
+# "Registros":https://github.com/Lexuil/AsisRfid/wiki/Registros
 # Configuraciones y herramientas
 ## Leer tarjeta
 ## Registrar nueva tarjeta
