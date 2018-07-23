@@ -1,7 +1,7 @@
 # "Inicio":https://github.com/Lexuil/AsisRfid/wiki/Inicio
 ## "Conectado":https://github.com/Lexuil/AsisRfid/wiki/Modo-conectado
 ### "Conexión a Wifi":https://github.com/Lexuil/AsisRfid/wiki/Conexi%C3%B3n-a-Wifi
-## Desconectado
+## "Desconectado":https://github.com/Lexuil/AsisRfid/wiki/Modo-desconectado
 # Registros
 ## Ingreso
 ## Salida
